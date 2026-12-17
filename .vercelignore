@@ -1,0 +1,33 @@
+
+# Environment files
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Logs
+logs/
+**/*.log
+
+# Testing
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Development files
+.git/
+.vscode/
+.idea/
+
+# Documentation
+TESTING_REPORT.md
+Prompting_Techniques.md
